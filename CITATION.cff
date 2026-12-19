@@ -1,0 +1,36 @@
+# Generated from https://github.com/soodoku/soodoku.github.io/blob/main/research/catalog.json
+# Edit the catalog, not this file.
+cff-version: 1.2.0
+message: If you use these materials, please cite the paper.
+title: "Replication materials for: What Future for Kirkuk? Evidence from a deliberative intervention"
+authors:
+  - given-names: "Ian"
+    family-names: "O'Flynn"
+  - given-names: "Gaurav"
+    family-names: "Sood"
+  - given-names: "Jalal"
+    family-names: "Mistaffa"
+  - given-names: "Nahwi"
+    family-names: "Saeed"
+repository-code: "https://github.com/soodoku/kirkuk"
+url: "https://gsood.com/research/what-future-for-kirkuk-evidence-from-a-deliberative-intervention/"
+preferred-citation:
+  type: article
+  title: "What Future for Kirkuk? Evidence from a deliberative intervention"
+  authors:
+    - given-names: "Ian"
+      family-names: "O'Flynn"
+    - given-names: "Gaurav"
+      family-names: "Sood"
+    - given-names: "Jalal"
+      family-names: "Mistaffa"
+    - given-names: "Nahwi"
+      family-names: "Saeed"
+  journal: "Democratization"
+  volume: "26"
+  issue: "7"
+  start: "1299"
+  end: "1317"
+  year: 2019
+  doi: "10.1080/13510347.2019.1629906"
+  url: "https://doi.org/10.1080/13510347.2019.1629906"
